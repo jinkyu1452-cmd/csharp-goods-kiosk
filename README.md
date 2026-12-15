@@ -7,7 +7,15 @@
 | 개발 | 김상원 개인 프로젝트 |
 | 기간 | 2026.07.30 ~ 07.31 |
 | 기술 | C#, .NET 6, Windows Forms, Windows Media Player COM |
-| 시연 | **시연영상 준비 중** |
+| 시연 | [시연영상 보기](https://github.com/jinkyu1452-cmd/csharp-goods-kiosk/releases/download/demo-v1/demo.mp4) |
+
+## 시연영상
+
+[![키오스크 실제 시연 미리보기](docs/demo-preview.png)](https://github.com/jinkyu1452-cmd/csharp-goods-kiosk/releases/download/demo-v1/demo.mp4)
+
+**1분 46초 · 1920×1080 · 30fps · 무음/기능 설명 자막**
+
+실제 프로그램을 실행해 인트로, 피팅룸, 상품 옵션, 굿즈·피규어, 장바구니, 가상 배송 정보, 모의 결제, 주문내역을 녹화했습니다. 대기 구간을 줄여 편집했으며 실제 결제 사업자와 연결하지 않습니다. [영상 구성·확인 범위](docs/demo.md)를 확인할 수 있습니다.
 
 ## 내가 구현한 부분
 
@@ -34,7 +42,7 @@
 ## 자료와 확인 범위
 
 - ZIP의 `lost intro.mp4`·`lost add.mp4`는 앱 내부 재생용 리소스로, 시연영상으로 표시하지 않았습니다.
-- Visual Studio MSBuild로 Release 빌드를 확인했습니다. 기존 .NET 6 지원 종료·COM·nullable 관련 경고는 남아 있으며, GUI 조작 시연은 재검증하지 않았습니다.
+- Visual Studio MSBuild로 Release 빌드를 확인했습니다. 기존 .NET 6 지원 종료·COM·nullable 관련 경고는 남아 있으며, 실제 GUI에서 피팅·상품 담기·가상 배송 정보·모의 결제·주문내역 경로를 확인하고 시연영상으로 기록했습니다.
 - 상용 게임을 소재로 한 교육용 개인 프로젝트이며, 이미지·영상의 권리는 원저작자에게 있습니다.
 
 ## 다른 프로젝트
